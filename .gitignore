@@ -1,0 +1,23 @@
+# Data (downloaded or generated; not committed)
+data/raw/
+data/processed/
+*.duckdb
+*.duckdb.wal
+*.parquet
+
+# Secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
